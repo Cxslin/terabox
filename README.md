@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/Zero--Dependency-ya-3fb950?style=for-the-badge" alt="Zero Dependency">
   <img src="https://img.shields.io/badge/API-dm.terabox.com-2f81f7?style=for-the-badge" alt="Host">
   <img src="https://img.shields.io/badge/Lisensi-MIT-8b949e?style=for-the-badge" alt="License">
+  <a href="https://github.com/Cxslin/terabox/actions/workflows/test.yml"><img src="https://github.com/Cxslin/terabox/actions/workflows/test.yml/badge.svg?branch=main" alt="tests"></a>
 </p>
 
 Satu CLI untuk daftar, unggah, unduh, bagi link, buat folder, hapus, ganti nama, pindah, dan salin file di TeraBox — memakai **sesi app** yang sudah login (`ndus`), jadi tidak perlu login ulang tiap kali.
@@ -102,8 +103,11 @@ await tbx.rm(['/backup/rapat.mp4']);
 ## 🧪 Uji
 
 ```bash
-npm test    # membuat folder /tbx_smoke, menjalankan semua perintah, lalu menghapusnya
+npm run test:offline   # tanpa sesi & tanpa network (dipakai CI)
+npm test               # uji semua perintah ke akun asli: buat /tbx_smoke, jalankan, hapus
 ```
+
+`test:offline` memeriksa parsing `surl`, kegagalan sesi yang jelas, dan kelengkapan `help`; workflow `.github/workflows/test.yml` menjalankannya di setiap push/PR.
 
 ## 🩺 Kalau Ada Masalah
 
