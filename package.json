@@ -1,0 +1,11 @@
+{
+  "name": "terabox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TeraBox client (list / upload / download / link / mkdir / rm / rename / move / copy) with a captured app session",
+  "main": "src/client.js",
+  "bin": { "tbx": "bin/tbx.js" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/smoke.js" },
+  "license": "MIT"
+}

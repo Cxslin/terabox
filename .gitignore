@@ -1,0 +1,4 @@
+session.json
+*.bin
+*.log
+node_modules/

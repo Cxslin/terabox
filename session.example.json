@@ -1,0 +1,15 @@
+{
+  "host": "https://dm.terabox.com",
+  "ndus": "ISI_NDUS_DARI_HAR",
+  "bdstoken": "opsional",
+  "devuid": "7A88BE24B1A344359F93555D9DE736B7|VLKLALHYN",
+  "cuid": "7A88BE24B1A344359F93555D9DE736B7|VLKLALHYN",
+  "zid": "Pen6WztBY19W0ZrxhE_1tBuGwCVd8iPNSjSZ3e01vN-UIDY7iyj381f6aLkI...",
+  "oncetoken": "PWn6WH2pY1...",
+  "channel": "android_16_Infinix X6871_bd-dubox_1024074a",
+  "version": "4.30.5",
+  "versioncode": "713",
+  "lang": "id_ID",
+  "clienttype": "1",
+  "userAgent": "dubox;4.30.5;Infinix+X6871;android-android;16;JSbridge1.0.10;jointbridge;1.1.39;"
+}
